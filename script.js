@@ -49,7 +49,7 @@
 
         for (let i = 0; i < 8; i++) {
     fish.push(new Koi(i));
-}nit
+}
 
     }
 
